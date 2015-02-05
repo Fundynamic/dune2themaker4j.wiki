@@ -1,5 +1,3 @@
-# Dune 2 - The Maker
-
 ## Goal
 The goal of this project is to create a RTS in a "Dune Universe" that is much more than simply click and destroy. 
 
