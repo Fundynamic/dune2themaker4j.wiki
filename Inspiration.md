@@ -11,7 +11,7 @@ Here are some inspirations:
 
 Resourcing, book keeping. Etc.
 
-## Total Anihilation
+## Total Annihilation
 Resources. Ie: Wind, Water, electrics. Interchangeable.
 
 
