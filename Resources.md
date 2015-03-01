@@ -6,7 +6,6 @@ I envision that resources are more tightly coupled. I think resource gathering i
 The player will need to satisfy several goals tied to spice (one obvious goal is to deliver a quota to the Emperor every X time) yet at the same time the Spice can (and should!) be traded for `credits` and `water`. The trading mechanisms should be easy to use and should be continuous so the player does not have to 'remind himself' of trading stuff regularly. 
 
 # My vision
-Concrete player actions or consequences are put in bold...
 
 ## The Spice Melange
 "The Spice is the most precious substance in the universe."
@@ -29,10 +28,10 @@ The spice melange is what ties the universe to Arrakis. Without it there would b
 - Missions
 
 ### Examples
-- **Pay Mercenaries to launch attacks on enemy players**
-- **Give to Fremen to befriend them (although it won't be enough to just give spice)**
-- **Bribe the Spacing Guild yourself to avoid radar detection (given you know how to directly contact them)**
-- **Flood the market with spice and let other players suddenly be confronted by abundance therefor getting less money for their spice == less agility (building stuff, sustaining troops, etc)**
+- Pay Mercenaries to launch attacks on enemy players
+- Give to Fremen to befriend them (although it won't be enough to just give spice)
+- Bribe the Spacing Guild yourself to avoid radar detection (given you know how to directly contact them)
+- Flood the market with spice and let other players suddenly be confronted by abundance therefor getting less money for their spice == less agility (building stuff, sustaining troops, etc)
 
 ## Credits/Solari/Money
 Obviously spice plays a big role, but other aspects are interesting as well. Spice in itself will not be enough, but it will play a vital role in acquiring another resource: money.
