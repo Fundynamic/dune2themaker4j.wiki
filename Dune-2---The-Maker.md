@@ -55,29 +55,6 @@ Main concern: "The Spice must flow" (in order to keep their monopoly on faster-t
 - Sardaukar (The Emperor)
 - Bene Gesserit (unsure if this should play any role at all)
 
-
-## Resources
-
-### Spice
-Main resource on the planet, the only reason people come to this dusty planet. Civilizations depend on the spice.
-
-Spice is harvested by Harvesters, and it has multiple purposes:
-1. You can trade them for credits (needed for constructing)
-2. You need a small amount to make food out of it (for your troops)
-3. You need unrefined Spice for the Spacing Guild to meet the quota
-
-
-### Water
-Required to survive. Used as a 'food' indicator as used in other RTS's
-
-Other ideas:
-- have it a region spread, so you need to be close to 'windtraps' ?
-
-
-### Wind (?)
-- Windtraps placed on windy places generate more power?
-- Windtraps placed on windy places generate more water? (should these be the same?)
-
 ## Specials
 
 ### Learn of the water of life
